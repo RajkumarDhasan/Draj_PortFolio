@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Skip link is the first Tab stop and becomes visible",
+    "pass": true,
+    "detail": "skip-link|Skip to content"
+  },
+  {
+    "name": "Skip link moves focus to main content",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Menu opens from keyboard; aria-expanded=true; focus moves into the sheet",
+    "pass": true,
+    "detail": "{\"open\":true,\"exp\":\"true\",\"inside\":true}"
+  },
+  {
+    "name": "Focus stays inside the open menu sheet (20 × Tab)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Menu order: Close, Taggo, TheEvents, Noma, About, Résumé, Contact",
+    "pass": true,
+    "detail": "Close | TaggoProfessional product work | TheEventsProfessional product work | NomaIndependent practice project | About | Résumé (PDF) | Contact"
+  },
+  {
+    "name": "Esc closes the sheet; focus returns to Menu; aria-expanded=false",
+    "pass": true,
+    "detail": "{\"open\":false,\"exp\":\"false\",\"focus\":\"site-header__menu\"}"
+  },
+  {
+    "name": "Tapping the backdrop closes the sheet",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Contact in the sheet closes it and lands on the footer contact",
+    "pass": true,
+    "detail": "{\"top\":119,\"focus\":\"contact\"}"
+  },
+  {
+    "name": "Case study opens with a dark header over the stage header; no chapter context yet; header 52 px",
+    "pass": true,
+    "detail": "{\"onStage\":true,\"reading\":false,\"height\":53}"
+  },
+  {
+    "name": "Reading header: chapter name shows the current chapter, progress line moves, still 52 px",
+    "pass": true,
+    "detail": "{\"onStage\":false,\"reading\":true,\"name\":\"People and stakeholders\",\"progress\":\"0.3513\",\"height\":53}"
+  },
+  {
+    "name": "Tapping the chapter name opens the chapter sheet with the current chapter marked and focused",
+    "pass": true,
+    "detail": "{\"open\":true,\"current\":\"03People and stakeholders\",\"focus\":\"03People and stakeholders\"}"
+  },
+  {
+    "name": "Chapter jump: sheet closes, heading lands below the header (not covered), focus on heading, URL updated",
+    "pass": true,
+    "detail": "{\"headingTop\":68,\"headerBottom\":53,\"focus\":\"decisions\",\"name\":\"Decisions\",\"url\":\"#decisions\"}"
+  },
+  {
+    "name": "Desktop: margin ChapterNav marks the chapter in view (aria-current=location)",
+    "pass": true,
+    "detail": "08Design system from zero"
+  },
+  {
+    "name": "Viewer opens from keyboard; focus on Close; count “1 of 2”; image has alt text",
+    "pass": true,
+    "detail": "{\"open\":true,\"count\":\"1 of 2\",\"focus\":\"Close\",\"alt\":\"Builder with a hot flat white: milk, sugar and coffee powder set.\"}"
+  },
+  {
+    "name": "Arrow key moves to the next screen (“2 of 2”); Next disabled at the end",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Viewer layout: Close top-left (48 px), prev/next in the bottom thumb zone",
+    "pass": true,
+    "detail": "{\"imgW\":358,\"closeTopLeft\":true,\"closeH\":48,\"prevBottom\":12}"
+  },
+  {
+    "name": "Caption panel can be hidden (aria-pressed=true)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Esc closes the viewer; focus returns to the screen that opened it",
+    "pass": true,
+    "detail": "{\"open\":false,\"focus\":true}"
+  },
+  {
+    "name": "Swipe left moves to the next screen",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Double-tap zooms to 2×",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Copy email: button says “Copied”, live region announces it, clipboard holds the address",
+    "pass": true,
+    "detail": "{\"label\":\"Copied\",\"live\":\"Email address copied\",\"clip\":\"drajkumar13@gmail.com\"}"
+  },
+  {
+    "name": "“Copied” reverts after 2 seconds",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reduced motion: motion tokens are 0 ms; the sheet fades without sliding",
+    "pass": true,
+    "detail": "{\"dur\":\"0s\",\"transform\":\"none\",\"transition\":\"opacity 0.15s\"}"
+  },
+  {
+    "name": "Reduced motion: no smooth scrolling",
+    "pass": true,
+    "detail": "auto"
+  },
+  {
+    "name": "Focus never hidden under the header (/work/taggo/, 70 × Tab)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Focus never hidden under the header (/, 70 × Tab)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Focus never hidden under the header (/specimen/, 70 × Tab)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "200 % text size at 320 px, no horizontal scroll (/)",
+    "pass": true,
+    "detail": "{\"sw\":320,\"cw\":320}"
+  },
+  {
+    "name": "200 % text size at 320 px, no horizontal scroll (/work/taggo/)",
+    "pass": true,
+    "detail": "{\"sw\":320,\"cw\":320}"
+  },
+  {
+    "name": "200 % text size at 320 px, no horizontal scroll (/about/)",
+    "pass": true,
+    "detail": "{\"sw\":320,\"cw\":320}"
+  },
+  {
+    "name": "200 % text size at 320 px, no horizontal scroll (/specimen/)",
+    "pass": true,
+    "detail": "{\"sw\":320,\"cw\":320}"
+  },
+  {
+    "name": "200 % text size at 390 px, no horizontal scroll (/)",
+    "pass": true,
+    "detail": "{\"sw\":390,\"cw\":390}"
+  },
+  {
+    "name": "200 % text size at 390 px, no horizontal scroll (/work/noma/)",
+    "pass": true,
+    "detail": "{\"sw\":390,\"cw\":390}"
+  },
+  {
+    "name": "200 % text size at 768 px, no horizontal scroll (/specimen/)",
+    "pass": true,
+    "detail": "{\"sw\":768,\"cw\":768}"
+  },
+  {
+    "name": "200 % text size at 1024 px, no horizontal scroll (/work/theevents/)",
+    "pass": true,
+    "detail": "{\"sw\":1024,\"cw\":1024}"
+  },
+  {
+    "name": "Header switches to stage colours over a stage band",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Header at 600px: inline nav, About marked current, height 64 px",
+    "pass": true,
+    "detail": "{\"menu\":\"none\",\"cur\":\"About\",\"h\":65}"
+  },
+  {
+    "name": "Header at 768px: inline nav, About marked current, height 64 px",
+    "pass": true,
+    "detail": "{\"menu\":\"none\",\"cur\":\"About\",\"h\":65}"
+  },
+  {
+    "name": "Header at 1024px: inline nav, About marked current, height 72 px",
+    "pass": true,
+    "detail": "{\"menu\":\"none\",\"cur\":\"About\",\"h\":73}"
+  },
+  {
+    "name": "Header at 1440px: inline nav, About marked current, height 72 px",
+    "pass": true,
+    "detail": "{\"menu\":\"none\",\"cur\":\"About\",\"h\":73}"
+  }
+]

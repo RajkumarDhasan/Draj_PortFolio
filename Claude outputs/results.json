@@ -1,0 +1,484 @@
+{
+  "pages": {
+    "/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 56
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 165
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 113
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 92
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 56
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 139
+      }
+    },
+    "/work/taggo/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 135
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 52
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 161
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 36
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 170
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 135
+      }
+    },
+    "/work/theevents/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 158
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 84
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 75
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 75
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 75
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 119
+      }
+    },
+    "/work/noma/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 36
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 133
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 85
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 36
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 76
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 50
+      }
+    },
+    "/about/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 61
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 51
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 135
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 135
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 51
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 170
+      }
+    },
+    "/specimen/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 96
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 203
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 219
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 223
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 196
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 108
+      }
+    },
+    "/lab/": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 138
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 19
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 45
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 54
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 128
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 155
+      }
+    },
+    "/404.html": {
+      "320": {
+        "overflowX": false,
+        "scrollW": 320,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 103
+      },
+      "360": {
+        "overflowX": false,
+        "scrollW": 360,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 46
+      },
+      "390": {
+        "overflowX": false,
+        "scrollW": 390,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 103
+      },
+      "768": {
+        "overflowX": false,
+        "scrollW": 768,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 81
+      },
+      "1024": {
+        "overflowX": false,
+        "scrollW": 1024,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 103
+      },
+      "1440": {
+        "overflowX": false,
+        "scrollW": 1440,
+        "offenders": [],
+        "axeViolations": [],
+        "smallTargets": [],
+        "initialKB": 46
+      }
+    }
+  },
+  "links": {
+    "/#main": 200,
+    "/": 200,
+    "/#work": 200,
+    "/about": 200,
+    "/resume.pdf": 200,
+    "/#contact": 200,
+    "/#work-title": 200,
+    "/work/taggo": 200,
+    "/work/theevents": 200,
+    "/work/noma": 200,
+    "/#how-title": 200,
+    "/#exp-title": 200,
+    "/work/taggo/#main": 200,
+    "/work/taggo/#contact": 200,
+    "/work/taggo/#snapshot": 200,
+    "/work/taggo/#context": 200,
+    "/work/taggo/#people": 200,
+    "/work/taggo/#discovery": 200,
+    "/work/taggo/#learned": 200,
+    "/work/taggo/#decisions": 200,
+    "/work/taggo/#structure": 200,
+    "/work/taggo/#interface": 200,
+    "/work/taggo/#driver": 200,
+    "/work/taggo/#system": 200,
+    "/work/taggo/#status": 200,
+    "/work/taggo/#reflection": 200,
+    "/work/theevents/#main": 200,
+    "/work/theevents/#contact": 200,
+    "/work/theevents/#snapshot": 200,
+    "/work/theevents/#context": 200,
+    "/work/theevents/#people": 200,
+    "/work/theevents/#promoter": 200,
+    "/work/theevents/#purchase": 200,
+    "/work/theevents/#decisions": 200,
+    "/work/theevents/#speed": 200,
+    "/work/theevents/#system": 200,
+    "/work/theevents/#status": 200,
+    "/work/theevents/#reflection": 200,
+    "/work/noma/#main": 200,
+    "/work/noma/#contact": 200,
+    "/work/noma/#snapshot": 200,
+    "/work/noma/#brief": 200,
+    "/work/noma/#who": 200,
+    "/work/noma/#decisions": 200,
+    "/work/noma/#structure": 200,
+    "/work/noma/#interaction": 200,
+    "/work/noma/#bilingual": 200,
+    "/work/noma/#system": 200,
+    "/work/noma/#states": 200,
+    "/work/noma/#test-first": 200,
+    "/work/noma/#reflection": 200,
+    "/about/#main": 200,
+    "/about/#contact": 200,
+    "/about/#approach": 200,
+    "/about/#experience": 200,
+    "/about/#education": 200,
+    "/about/#capabilities": 200,
+    "/about/#languages": 200,
+    "/specimen/#main": 200,
+    "/specimen/#contact": 200,
+    "/specimen/#sp-colour": 200,
+    "/specimen/#sp-type": 200,
+    "/specimen/#sp-layout": 200,
+    "/specimen/#sp-components": 200,
+    "/specimen/#sp-story": 200,
+    "/specimen/#sp-demo-section": 200,
+    "/specimen/#sp-demo-chapter": 200,
+    "/lab/#main": 200,
+    "/lab/#contact": 200,
+    "/404.html#main": 200,
+    "/404.html#contact": 200
+  },
+  "summary": {
+    "runs": 48,
+    "overflowRuns": 0,
+    "axeViolationRuns": 0,
+    "smallTargetRuns": 0,
+    "brokenLinks": []
+  }
+}
